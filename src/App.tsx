@@ -215,36 +215,6 @@ export default function App() {
     a.click();
   }, [lighting]);
 
-  const handleDownloadSingleHtml = useCallback(async () => {
-    soundEngine.playInspect();
-    try {
-      let res = await fetch('./pt-abc-isometric-single.html');
-      if (!res.ok) {
-        res = await fetch('./index.html');
-      }
-      if (!res.ok) return;
-      const htmlText = await res.text();
-      const blob = new Blob([htmlText], { type: 'text/html;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'pt-abc-isometric-single.html';
-      a.click();
-      URL.revokeObjectURL(url);
-    } catch {
-      // Fallback: save current document HTML if already running standalone
-      const blob = new Blob([`<!doctype html>\n${document.documentElement.outerHTML}`], {
-        type: 'text/html;charset=utf-8',
-      });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'pt-abc-isometric-single.html';
-      a.click();
-      URL.revokeObjectURL(url);
-    }
-  }, []);
-
   const handleRotateBuilder = useCallback(() => {
     soundEngine.playRotate();
     setRotationY((prev) => (prev + 1) % 4);
@@ -553,7 +523,6 @@ export default function App() {
             }}
             onOrbitStep={handleOrbitStep}
             onCaptureSnapshot={handleCaptureSnapshot}
-            onDownloadSingleHtml={handleDownloadSingleHtml}
             activeZone={activeZone}
             onSelectZone={handleSelectZone}
             simSpeed={simSpeed}

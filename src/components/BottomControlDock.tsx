@@ -5,7 +5,6 @@ import {
   ChevronUp,
   Eraser,
   FastForward,
-  FileCode2,
   Hammer,
   Layers,
   LayoutGrid,
@@ -44,7 +43,6 @@ interface BottomControlDockProps {
   onToggleFlow: () => void;
   onOrbitStep: (dir: -1 | 1) => void;
   onCaptureSnapshot: () => void;
-  onDownloadSingleHtml: () => void;
   // Audit mode props
   activeZone: ZoneId;
   onSelectZone: (zone: ZoneId) => void;
@@ -84,7 +82,6 @@ export const BottomControlDock: React.FC<BottomControlDockProps> = ({
   onToggleFlow,
   onOrbitStep,
   onCaptureSnapshot,
-  onDownloadSingleHtml,
   activeZone,
   onSelectZone,
   simSpeed,
@@ -265,16 +262,6 @@ export const BottomControlDock: React.FC<BottomControlDockProps> = ({
             >
               <Camera className="w-3.5 h-3.5 text-amber-400" />
               <span className="hidden sm:inline">PNG</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={onDownloadSingleHtml}
-              title="Unduh Aplikasi sebagai 1 File Single HTML"
-              className="flex items-center gap-1 px-2.5 py-1.5 rounded-md bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700/70 text-[11px] font-medium cursor-pointer transition-colors whitespace-nowrap"
-            >
-              <FileCode2 className="w-3.5 h-3.5 text-emerald-400" />
-              <span className="hidden sm:inline">HTML</span>
             </button>
           </div>
         </div>
