@@ -1,0 +1,8 @@
+{
+  "name": "PT. ABC Virtual Isometric Builder & Audit Sim",
+  "description": "Simulasi 3D Isometric Builder dan Praktikum Auditing manufaktur mebel sofa PT. ABC dengan 3 gudang, 3 departemen produksi, alur forklift animasi, observasi stock opname, uji cut-off 31 Desember, dan penelusuran dokumen audit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,77 @@
+Berikut adalah draf deskripsi profil dan alur operasional perusahaan manufaktur mebel PT. ABC yang dirancang khusus untuk kebutuhan praktikum Mata Kuliah Auditing, dengan struktur yang memudahkan visualisasi dalam simulasi Isometric 3D.
+
+Profil Umum Perusahaan: PT. ABC
+PT. ABC adalah perusahaan manufaktur berskala menengah yang bergerak di bidang produksi mebel (furniture) rumah tangga dan perkantoran, dengan produk unggulan berupa Sofa (seperti Sofa 3-Seater, L-Shape Sofa, dan Armchair). Perusahaan menerapkan sistem pencatatan persediaan perpetual dan metode harga pokok pesanan (job order costing) maupun proses (process costing) untuk memenuhi pesanan retail serta proyek komersial.
+
+Dalam simulasi operasional berbasis Isometric 3D, tata letak pabrik (plant layout) PT. ABC dirancang secara linier untuk mempermudah observasi fisik (physical observation) dan penelusuran dokumen (vouching & tracing) oleh auditor.
+
+1. Manajemen Gudang (3 Zona Penyimpanan)
+Untuk menjaga pengendalian internal atas aset fisik, area penyimpanan di dalam lingkungan pabrik dibagi menjadi tiga gudang terpisah dengan akses terbatas:
+
+Gudang Bahan Baku (Raw Material Warehouse)
+
+Fungsi: Menyimpan seluruh persediaan utama dan penolong sebelum masuk ke lini produksi.
+
+Isi Fisik (Visual 3D): Rak-rak penyimpanan Kayu (kayu solid seperti jati, mahoni, sungkai, serta kayu olahan seperti plywood/MDF) di sisi kiri, dan rak gulungan Fabrics (kain pelapis sofa seperti canvas, velvet, suede, kulit sintetis, serta busa/dacron dan pegas) di sisi kanan.
+
+Dokumen Kunci: Laporan Penerimaan Barang (Receiving Report), Kartu Stok (Bin Card), dan Bukti Permintaan Bahan Baku (Material Requisition Form).
+
+Gudang Bahan Dalam Proses (Work-in-Process / WIP Warehouse)
+
+Fungsi: Area transit dan penyimpanan sementara untuk komponen setengah jadi (misalnya rangka kayu yang sudah dirakit dan dihaluskan) sebelum memasuki tahap perakitan akhir/pelapisan. Memudahkan auditor melakukan pisah batas (cut-off) persediaan pada akhir periode.
+
+Isi Fisik (Visual 3D): Palet berisi rangka sofa kayu setengah jadi yang diberi label nomor batch produksi.
+
+Dokumen Kunci: Kartu Harga Pokok Pesanan (Job Cost Sheet) dan Laporan Perpindahan Antar-Departemen (Departmental Transfer Ticket).
+
+Gudang Barang Jadi (Finished Goods Warehouse)
+
+Fungsi: Menyimpan unit sofa yang telah selesai diproduksi dan lulus uji kualitas (Quality Control), siap untuk dikirim ke pelanggan.
+
+Isi Fisik (Visual 3D): Barisan sofa yang sudah dikemas plastik pelindung dan kardus sudut, tersusun rapi di zona pengiriman (loading dock).
+
+Dokumen Kunci: Laporan Produksi Selesai (Finished Goods Report), Surat Jalan (Delivery Order), dan Faktur Penjualan.
+
+2. Departementalisasi Proses Produksi (3 Departemen)
+Alur produksi di lantai pabrik terbagi ke dalam tiga departemen utama yang saling berurutan dalam simulasi 3D:
+
+No	Nama Departemen	Aktivitas Operasional Utama	Input & Output	Fokus Pengendalian & Audit
+1	Departemen Pemotongan & Pembentukan (Cutting & Machining Dept.)	Pemotongan balok/papan kayu sesuai pola desain, penyerutan, pengeboran, serta pemotongan pola kain (fabrics) dan busa.	
+Input: Kayu & Fabrics dari Gudang Bahan Baku.
+
+
+Output: Komponen rangka kayu & potongan pola kain.
+
+Tingkat sisa bahan (scrap/waste) kayu dan kain; otorisasi Material Requisition.
+2	Departemen Perakitan Rangka & Finishing (Assembly & Finishing Dept.)	Penggabungan komponen kayu menjadi rangka sofa utuh, pemasangan pegas (spring), pengamplasan, serta pelapisan cat/vernis pada bagian kaki atau aksen kayu.	
+Input: Komponen kayu.
+
+
+Output: Rangka sofa jadi (disimpan sementara di Gudang WIP).
+
+Pencatatan jam kerja langsung (time ticket) dan alokasi overhead pabrik.
+3	Departemen Pelapisan & Pengepakan (Upholstery & Packaging Dept.)	Pemasangan busa, penjahitan serta pemasangan fabrics pada rangka sofa, pemasangan kaki sofa, inspeksi akhir (QC), dan pengemasan.	
+Input: Rangka sofa dari Gudang WIP + potongan fabrics & aksesoris.
+
+
+Output: Sofa jadi (masuk ke Gudang Barang Jadi).
+
+Validasi Quality Control, perhitungan unit ekuivalen WIP akhir periode, dan serah terima ke Gudang Barang Jadi.
+3. Skenario Visualisasi Isometric 3D untuk Praktikum Audit
+Dalam lingkungan simulasi 3D, mahasiswa (berperan sebagai auditor) dapat berinteraksi dengan objek dan ruangan berikut untuk menjalankan prosedur audit:
+
+Alur Pergerakan Fisik: Terlihat animasi forklift atau pekerja memindahkan kayu dari Gudang Bahan Baku 
+→
+→ melewati 3 Departemen Produksi 
+→
+→ transit di Gudang WIP 
+→
+→ berakhir di Gudang Barang Jadi.
+
+Titik Pemeriksaan Audit (Audit Checkpoints):
+
+Observasi Stock Opname: Mahasiswa dapat mengklik tumpukan kayu, gulungan fabrics, rangka di Gudang WIP, dan sofa di Gudang Barang Jadi untuk mencocokkan jumlah fisik dengan catatan kartu stok sistem.
+
+Uji Cut-Off (Pisah Batas): Visualisasi area receiving dock (penerimaan bahan baku) dan shipping dock (pengiriman barang jadi) pada tanggal 31 Desember untuk mengidentifikasi barang dalam perjalanan (goods in transit) atau barang konsinyasi.
+
+Penelusuran Dokumen (Audit Trail): Setiap ruangan/departemen memiliki ikon meja administrasi yang memunculkan sampel dokumen transaksi (PO, Receiving Report, Material Requisition, Time Card, Delivery Order) untuk diuji kelengkapan otorisasi dan akurasi angkanya.
